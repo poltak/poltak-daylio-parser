@@ -31,13 +31,17 @@
     "typescript",
     "mood"
   ],
-  "author": "Jonathan Poltak Samosir <jonathan.samosir@gmail.com> (https://poltak.github.io)",
+  "author": {
+    "name": "Jonathan Poltak Samosir",
+    "email": "jonathan.samosir@gmail.com",
+    "url": "https://poltak.github.io"
+  },
   "homepage": "https://poltak.github.io",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/poltak/poltak-daylio-parser.git"
   },
-  "license": "ISC",
+  "license": "Apache-2.0",
   "devDependencies": {
     "@types/node": "^24.5.2",
     "typescript": "^5.9.2",

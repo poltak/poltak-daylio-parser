@@ -1,0 +1,46 @@
+{
+  "name": "poltak-daylio-parser",
+  "version": "0.1.0",
+  "description": "Parse Daylio CSV exports into reusable TypeScript data structures",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "daylio",
+    "csv",
+    "parser",
+    "typescript",
+    "mood"
+  ],
+  "author": "Jonathan Poltak Samosir <jonathan.samosir@gmail.com> (https://poltak.github.io)",
+  "homepage": "https://poltak.github.io",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/poltak/poltak-daylio-parser.git"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
